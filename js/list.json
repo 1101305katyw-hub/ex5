@@ -1,64 +1,64 @@
 [
 	{
-		"image":"images/s1.jpg",
-		"title":"海景",
-		"material":"照片",
-		"size":"20 x 30 cm",
-		"year":"2023",
-		"type":"sea"
-	},
-
-	{
-		"image":"images/s2.jpg",
-		"title":"海景",
-		"material":"照片",
-		"size":"20 x 30 cm",
-		"year":"2023",
-		"type":"sea"
-	},
-
-	{
-		"image":"images/s3.jpg",
-		"title":"海景",
+		"image":"images/L.JPG",
+		"title":"Locking",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2026",
-		"type":"sea"
+		"type":"D"
 	},
 
-    {
-		"image":"images/b1.jpg",
-		"title":"瓢蟲",
+	{
+		"image":"images/F.JPG",
+		"title":"Feminine Freestyle",
 		"material":"照片",
 		"size":"20 x 30 cm",
-		"year":"2024",
-		"type":"insect"
+		"year":"2026",
+		"type":"D"
 	},
 
-    {
-		"image":"images/b2.jpg",
-		"title":"蝸牛",
+	{
+		"image":"images/P.JPG",
+		"title":"Popping",
 		"material":"照片",
 		"size":"20 x 30 cm",
-		"year":"2024",
-		"type":"insect"
+		"year":"2026",
+		"type":"D"
 	},
 
     {
-		"image":"images/f1.jpg",
-		"title":"花朵",
+		"image":"images/a1.jpg",
+		"title":"Ending Selfie",
 		"material":"照片",
-		"s":"20 x 30 cm",
-		"year":"2025",
-		"type":"flower"
+		"size":"20 x 30 cm",
+		"year":"2026",
+		"type":"A"
+	},
+
+    {
+		"image":"images/a2.JPG",
+		"title":"Ending Pose",
+		"material":"照片",
+		"size":"20 x 30 cm",
+		"year":"2026",
+		"type":"A"
+	},
+
+    {
+		"image":"images/m1.JPEG",
+		"title":"Me",
+		"material":"照片",
+		"size":"20 x 30 cm",
+		"year":"2026",
+		"type":"M"
 	},
     
     {
-		"image":"images/f2.jpg",
-		"title":"橡果實",
+		"image":"images/m2.jpg",
+		"title":"Also Me",
 		"material":"照片",
 		"size":"20 x 30 cm",
 		"year":"2026",
-		"type":"flower"
+		"type":"M"
 	}
 ]

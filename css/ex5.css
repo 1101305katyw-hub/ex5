@@ -2,28 +2,29 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 
 :root{
-    --white:rgba(255, 255, 255, 1);
-    --white_alpha:rgba(255, 255, 255, 0.3);
+    --white:rgb(51, 54, 50);
+    --white_alpha:rgba(255, 255, 255, 0.645);
 
-    --themecolor:rgba(254, 250, 224, 1);
-    --themecolor_dark:rgba(38, 50, 22, 1);
+    --themecolor:rgb(30, 28, 28);
+    --themecolor_dark:rgb(80, 192, 80);
     
-    --textcolor:rgba(188, 108, 37, 1);
+    --textcolor:rgb(76, 188, 54);
     --textcolor_l:rgba(188, 108, 37, .3);
     --textcolor_d:rgba(60, 42, 28, 1);
-    --textcolor_h:rgba(240, 180, 40, 1);
-    --textshadow:rgba(60, 42, 28, 0.5);
+    --textcolor_h:rgb(115, 152, 103);
+    --textshadow:rgba(47, 255, 0, 0.5);
 
-    --swiper-theme-color:rgba(188, 108, 37, 1);
+    --swiper-theme-color:rgb(14, 226, 14);
 }
 
 body{
     padding: 0;
     margin: 0;
     font-size: 1.3rem;
-    color:rgba(188, 108, 37, 1);
+    color:rgb(67, 244, 23);
     background: var(--themecolor);
     font-family: "Montserrat", "Noto Sans TC", sans-serif;
 }
@@ -35,7 +36,7 @@ body{
 
 a{
     text-decoration: none;
-    color: rgba(188, 108, 37, 1);
+    color: rgb(217, 241, 212);
     display: inline-block;
 }
 
@@ -93,16 +94,20 @@ nav a{
     align-items: center;
 }
 
-.swiper-slide h1{
+.swiper-slide h1 {
     position: absolute;
-    top:18%;
-	left:50%;
-	transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
 
-    font-family: "Moirai One", system-ui;
-    font-size: 150px;
-    color:var(--white_alpha);
-    text-shadow: 0 4px 24px var(--textshadow);
+    margin: 0;
+    white-space: nowrap;
+    text-align: center;
+
+    font-family: "Press Start 2P", system-ui;
+    font-size: 120px;
+    color: var(--white_alpha);
+    text-shadow: 0 5px 30px var(--textshadow);
 }
 
 .swiper-slide video{
@@ -149,12 +154,12 @@ aside .list{
 }
 
 .list:hover{
-    border-top: solid 5px rgba(188, 108, 37, 1);
+    border-top: solid 5px rgb(76, 188, 54);
 	cursor:pointer;
 }
 
 aside .ch_bg{
-	border-top: solid 5px rgba(188, 108, 37, 1);
+	border-top: solid 5px rgb(76, 188, 54);
 }
 
 /*article*/
@@ -184,6 +189,7 @@ article{
     padding: 10px;
     box-sizing: border-box;
     transition: transform .4s ease, box-shadow .4s ease;
+    
 }
 
 .card .imgbox{
@@ -227,12 +233,12 @@ article{
     border-radius: 50%;
     text-align: center;
     line-height:50px;
-    background:rgba(188, 108, 37, 1);
+    background:rgb(79, 220, 54);
     color:var(--white);
 }
 
 .totopbt a:hover{
-    background:var(--themecolor_dark);
+    background:rgba(57, 232, 26, 0.582);
     color:var(--white);
 }
 
